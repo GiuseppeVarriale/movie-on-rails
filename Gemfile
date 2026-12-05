@@ -89,7 +89,7 @@ group :test do
   gem "database_cleaner-active_record", "~> 2.2"
   # Browser (system) specs driving headless Chrome without Selenium
   gem "capybara", "~> 3.40"
-  gem "cuprite", "~> 0.20"
+  gem "cuprite", "~> 0.22"
 end
 
 gem "dotenv", "~> 3.2", groups: [ :development, :test ]
